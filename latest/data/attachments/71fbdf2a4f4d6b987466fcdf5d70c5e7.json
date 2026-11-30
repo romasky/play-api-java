@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "VALIDATION_ERROR",
+        "message": "Invalid request body",
+        "details": "password must be at least 8 characters long"
+    },
+    "timestamp": "2026-11-30T20:48:52.855707792Z",
+    "request_id": "66945379-04a6-4982-8d9f-efcbadb6d4e6"
+}
