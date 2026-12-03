@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "DUPLICATE_USER",
+        "message": "Email or username already exists",
+        "details": "Database operation failed"
+    },
+    "timestamp": "2026-12-03T09:48:59.059432271Z",
+    "request_id": "6c11226b-4335-4534-b5f2-f908cc2876c9"
+}
