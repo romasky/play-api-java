@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "INVALID_TOKEN",
+        "message": "Invalid or expired token",
+        "details": "Token does not match user or has expired"
+    },
+    "timestamp": "2026-12-04T16:44:04.380719593Z",
+    "request_id": "1ea304ef-1442-45eb-9abd-d3f472a5671a"
+}
