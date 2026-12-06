@@ -1,1 +1,1 @@
-{"id":"cd6656ca278ce041659facfcc2db685b.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests/play_qa_api/LoginTests.feature:88","name":"Login with password shorter than 8 chars returns 400 VALIDATION_ERROR","status":"passed","testResultsByEnv":{"default":"c1b502a4cefd867fa004ea384e255ca3"}}
+{"id":"cd6656ca278ce041659facfcc2db685b.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests/play_qa_api/LoginTests.feature:88","name":"Login with password shorter than 8 chars returns 400 VALIDATION_ERROR","status":"passed","testResultsByEnv":{"default":"64b158d07c232cf26f6455b73c385655"}}

@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "MAILBOX_NOT_FOUND",
+        "message": "Mailbox not found",
+        "details": "mailbox not found"
+    },
+    "timestamp": "2026-12-06T16:52:50.35246553Z",
+    "request_id": "92724276-70d9-4d30-8d44-1f6dc788a67c"
+}
