@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "ADDRESS_TAKEN",
+        "message": "That email address is already in use. Please choose a different local part.",
+        "details": "email address already taken"
+    },
+    "timestamp": "2026-12-07T21:28:16.963498009Z",
+    "request_id": "8500d166-21a3-4574-a4e4-d2f31ce03e56"
+}
