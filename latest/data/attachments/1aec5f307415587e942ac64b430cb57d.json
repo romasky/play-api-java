@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "USER_NOT_FOUND",
+        "message": "User not found",
+        "details": "invalid user ID"
+    },
+    "timestamp": "2026-12-11T01:05:05.368788525Z",
+    "request_id": "5c924d96-9ad3-48d5-9d63-b7e93ef20d71"
+}
