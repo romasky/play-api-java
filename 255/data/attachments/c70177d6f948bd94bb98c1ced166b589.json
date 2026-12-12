@@ -1,0 +1,39 @@
+{
+    "id": "6b1c9febeb12c1706fd9bba6",
+    "email": "47e67vnays@play-qa.com",
+    "username": "user_ln7e37l4",
+    "access_token": "usr_1797038059_765afd2c5e7427d7f65be0c305966934",
+    "profile": {
+        "first_name": "Testusbase",
+        "last_name": "Userdojdec"
+    },
+    "contacts": {
+        "phone_verified": false
+    },
+    "address": {
+        
+    },
+    "employment": {
+        
+    },
+    "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+    },
+    "metadata": {
+        "created_at": "2026-12-12T01:14:19.664025989Z",
+        "updated_at": "2026-12-12T01:14:19.664025989Z",
+        "expires_at": "2026-12-13T01:14:19.664025989Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+    }
+}

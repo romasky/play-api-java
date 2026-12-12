@@ -1,1 +1,1 @@
-{"id":"2cf3e2335f0b9b82306ae00fea1f4bdc.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests/play_qa_api/DeleteUserTests.feature:31","name":"Delete with no Authorization header returns 401 MISSING_TOKEN","status":"passed","testResultsByEnv":{"default":"1ddb33890b374db2054200b60fe2a6b2"}}
+{"id":"2cf3e2335f0b9b82306ae00fea1f4bdc.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests/play_qa_api/DeleteUserTests.feature:31","name":"Delete with no Authorization header returns 401 MISSING_TOKEN","status":"passed","testResultsByEnv":{"default":"6d818e069894c6ea8eac47ace6f8be63"}}
