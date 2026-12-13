@@ -1,0 +1,39 @@
+{
+    "id": "6b1f2a54eb12c1706fd9c20e",
+    "email": "ga1xnoij6v@play-qa.com",
+    "username": "user_b5aenl7x",
+    "access_token": "usr_1797204564_bd80326d5bc15dc4add46cd7735eb916",
+    "profile": {
+        "first_name": "Testtipaxy",
+        "last_name": "Usereoamyj"
+    },
+    "contacts": {
+        "phone_verified": false
+    },
+    "address": {
+        
+    },
+    "employment": {
+        "status": "freelancer"
+    },
+    "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+    },
+    "metadata": {
+        "created_at": "2026-12-13T23:29:24.352769935Z",
+        "updated_at": "2026-12-13T23:29:24.352769935Z",
+        "expires_at": "2026-12-14T23:29:24.352769935Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+    }
+}
