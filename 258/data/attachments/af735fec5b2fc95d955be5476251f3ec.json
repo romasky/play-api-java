@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "VALIDATION_ERROR",
+        "message": "Invalid request body",
+        "details": "bio must be at most 500 characters long"
+    },
+    "timestamp": "2026-12-15T04:28:14.966890247Z",
+    "request_id": "e5c8697f-ccde-4bc3-8378-05d601cfd233"
+}
