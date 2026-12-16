@@ -1,0 +1,39 @@
+{
+    "id": "6b22dac1eb12c1706fd9cd40",
+    "email": "cw6ci5baaz@play-qa.com",
+    "username": "user_ccdkzkue",
+    "access_token": "usr_1797446337_bf8af860207fb983d5bf1fb4058306ec",
+    "profile": {
+        "first_name": "Testufagnh",
+        "last_name": "Userynsvek"
+    },
+    "contacts": {
+        "phone_verified": false
+    },
+    "address": {
+        
+    },
+    "employment": {
+        "status": "student"
+    },
+    "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+    },
+    "metadata": {
+        "created_at": "2026-12-16T18:38:57.534407797Z",
+        "updated_at": "2026-12-16T18:38:57.534407797Z",
+        "expires_at": "2026-12-17T18:38:57.534407797Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+    }
+}
