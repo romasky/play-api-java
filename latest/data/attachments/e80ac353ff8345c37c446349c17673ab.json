@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "INVALID_PAGINATION",
+        "message": "page must be 1-1000000 and limit a positive integer",
+        "details": "page must be 1-1000000 and limit a positive integer: 'page' must be an integer in 1-1000000, got \"abc\""
+    },
+    "timestamp": "2026-12-20T14:05:43.468677349Z",
+    "request_id": "745710b2-55d3-4de2-bcf0-d999964a5854"
+}

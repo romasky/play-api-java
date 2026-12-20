@@ -1,0 +1,40 @@
+{
+    "id": "6b27e04aeb12c1706fd9dbdb",
+    "email": "2z4nnurtre@play-qa.com",
+    "username": "user_13o6wk0v",
+    "access_token": "usr_1797775434_f147a5da251604ffc36961e7dc14827b",
+    "profile": {
+        "first_name": "Testilemin",
+        "last_name": "Useruxpowt",
+        "gender": "other"
+    },
+    "contacts": {
+        "phone_verified": false
+    },
+    "address": {
+        
+    },
+    "employment": {
+        
+    },
+    "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+    },
+    "metadata": {
+        "created_at": "2026-12-20T14:03:54.673540405Z",
+        "updated_at": "2026-12-20T14:03:54.673540405Z",
+        "expires_at": "2026-12-21T14:03:54.673540405Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+    }
+}

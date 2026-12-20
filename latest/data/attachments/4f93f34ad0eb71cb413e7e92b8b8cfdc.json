@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "VALIDATION_ERROR",
+        "message": "Invalid request body",
+        "details": "theme must be one of: light dark system"
+    },
+    "timestamp": "2026-12-20T14:04:43.146583021Z",
+    "request_id": "924a730d-7d60-45b4-8f64-5fed31128ecc"
+}

@@ -1,0 +1,45 @@
+{
+    "id": "6b27e032eb12c1706fd9dbd1",
+    "email": "qu7kuhm7oi@play-qa.com",
+    "username": "user_syqzur90",
+    "access_token": "usr_1797775410_69795127db80ff7326621b5ba6d20add",
+    "profile": {
+        "first_name": "Testtwzysg",
+        "last_name": "Userpiiscx",
+        "bio": "Test user bio",
+        "gender": "male"
+    },
+    "contacts": {
+        "phone": "+13173039588",
+        "phone_verified": false,
+        "telegram": "@testuser"
+    },
+    "address": {
+        "country": "US",
+        "city": "San Francisco"
+    },
+    "employment": {
+        "status": "employed",
+        "company": "Test Corp"
+    },
+    "settings": {
+        "language": "en",
+        "timezone": "America/Los_Angeles",
+        "theme": "dark",
+        "notifications_enabled": true,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+    },
+    "metadata": {
+        "created_at": "2026-12-20T14:03:30.665471266Z",
+        "updated_at": "2026-12-20T14:03:30.665471266Z",
+        "expires_at": "2026-12-21T14:03:30.665471266Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+    }
+}
