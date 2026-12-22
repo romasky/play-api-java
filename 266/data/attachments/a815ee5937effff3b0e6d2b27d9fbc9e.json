@@ -1,0 +1,9 @@
+{
+    "success": false,
+    "error": {
+        "code": "INVALID_CREDENTIALS",
+        "message": "Invalid email or password"
+    },
+    "timestamp": "2026-12-22T15:36:59.839503055Z",
+    "request_id": "e1692114-9007-46a4-841c-6639e615f4a3"
+}
