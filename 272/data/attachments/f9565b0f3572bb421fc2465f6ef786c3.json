@@ -1,0 +1,39 @@
+{
+    "id": "6b32ab29eb12c1706fd9f967",
+    "email": "g9odaprltl@play-qa.com",
+    "username": "user_769yjvwu",
+    "access_token": "usr_1798482729_dbfe5539414802ddfaedfe826310adb3",
+    "profile": {
+        "first_name": "Testvvmaap",
+        "last_name": "Userwavloc"
+    },
+    "contacts": {
+        "phone_verified": false
+    },
+    "address": {
+        
+    },
+    "employment": {
+        "status": "student"
+    },
+    "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+    },
+    "metadata": {
+        "created_at": "2026-12-28T18:32:09.71035474Z",
+        "updated_at": "2026-12-28T18:32:09.71035474Z",
+        "expires_at": "2026-12-29T18:32:09.71035474Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+    }
+}
