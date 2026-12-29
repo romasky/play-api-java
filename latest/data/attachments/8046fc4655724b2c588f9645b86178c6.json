@@ -1,0 +1,44 @@
+{
+    "id": "6b33dbf4eb12c1706fd9fd10",
+    "email": "mwubaz7efb@play-qa.com",
+    "username": "user_h8bwf09y",
+    "access_token": "usr_1798560756_3bc0789fada2e75633633120e6ae3f77",
+    "profile": {
+        "first_name": "Testkovykq",
+        "last_name": "Userjoivqr",
+        "interests": [
+            "coding",
+            "travel",
+            "music"
+        ]
+    },
+    "contacts": {
+        "phone_verified": false
+    },
+    "address": {
+        
+    },
+    "employment": {
+        
+    },
+    "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+    },
+    "metadata": {
+        "created_at": "2026-12-29T16:12:36.031252173Z",
+        "updated_at": "2026-12-29T16:12:36.031252173Z",
+        "expires_at": "2026-12-30T16:12:36.031252173Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+    }
+}

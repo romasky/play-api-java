@@ -1,0 +1,10 @@
+{
+    "success": false,
+    "error": {
+        "code": "INVALID_TOKEN_FORMAT",
+        "message": "Invalid authorization header format",
+        "details": "Expected format: Bearer <token>"
+    },
+    "timestamp": "2026-12-29T16:17:49.395312671Z",
+    "request_id": "15532906-22a7-4a09-b367-b3326a5ac656"
+}
